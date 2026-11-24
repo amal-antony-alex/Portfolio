@@ -1,0 +1,22 @@
+{
+  "name": "temple-night",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node build.mjs --serve",
+    "build": "node build.mjs",
+    "build:vercel": "node build.mjs --vercel-output",
+    "preview": "node preview.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "0.149.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}
