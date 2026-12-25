@@ -6,12 +6,12 @@ const projects = {
     tools: "PyTorch, FastAPI, React, PostgreSQL, Docker",
     repo: "amal-antony-alex/Autonomous-SOC-Agent"
   },
-  soarguard: {
-    name: "SOARGuard",
-    description: "A security automation dashboard that scores Wazuh-style alerts, extracts indicators of compromise, and selects response playbooks based on incident priority.",
-    skills: "Risk scoring, threat intelligence enrichment, playbook design, REST API development",
-    tools: "FastAPI, React, SQLite",
-    repo: "amal-antony-alex/SOARGuard"
+  nexsentra: {
+    name: "NexSentra",
+    description: "A self-hosted security operations platform for alert ingestion, incident investigation, threat intelligence, and human-approved response workflows with audit trails.",
+    skills: "Security event management, incident response, threat intelligence, workflow governance",
+    tools: "React, Python, FastAPI, PostgreSQL, Docker",
+    repo: "amal-antony-alex/NexSentra"
   },
   resume: {
     name: "AI Resume Analyzer",
