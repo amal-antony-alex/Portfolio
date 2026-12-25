@@ -1,4 +1,4 @@
-# Kage — Portfolio Website
+# Portfolio Website
 
 A personal portfolio website built with React, TypeScript, and Three.js. The landing page uses custom shaders for its visual effects.
 
